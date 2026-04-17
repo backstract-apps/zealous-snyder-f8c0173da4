@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: zealous-snyder-f8c0173da4-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: zealous-snyder-f8c0173da4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
